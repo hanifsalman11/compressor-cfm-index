@@ -878,5 +878,15 @@
     "tank_gal": 60,
     "hp": 3.7,
     "date": "2026-12-01"
+  },
+  {
+    "tool_name": "Brad Nailer",
+    "slug": "brad-nailer-cfm-compressor-size-calculator",
+    "title": "Brad Nailer CFM @ 90 PSI, Tank Size & Compressor Calculator (2026)",
+    "description": "Calculate exact continuous SCFM (10.8 CFM recommended), tank drawdown reserve (171s on 60 Gal), and HP sizing for Brad Nailer.",
+    "cfm": 11.5,
+    "tank_gal": 60,
+    "hp": 3.7,
+    "date": "2026-12-04"
   }
 ]
