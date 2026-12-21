@@ -958,5 +958,15 @@
     "tank_gal": 60,
     "hp": 3.7,
     "date": "2026-12-18"
+  },
+  {
+    "tool_name": "Phoenix",
+    "slug": "phoenix-cfm-compressor-size-calculator",
+    "title": "Phoenix CFM @ 90 PSI, Tank Size & Compressor Calculator (2026)",
+    "description": "Calculate exact continuous SCFM (10.8 CFM recommended), tank drawdown reserve (171s on 60 Gal), and HP sizing for Phoenix.",
+    "cfm": 11.5,
+    "tank_gal": 60,
+    "hp": 3.7,
+    "date": "2026-12-21"
   }
 ]
