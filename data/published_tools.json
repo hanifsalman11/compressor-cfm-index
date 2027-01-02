@@ -1008,5 +1008,15 @@
     "tank_gal": 60,
     "hp": 3.7,
     "date": "2027-01-01"
+  },
+  {
+    "tool_name": "Air Compressor Manual Pdf",
+    "slug": "air-compressor-manual-pdf-cfm-compressor-size-calculator",
+    "title": "Air Compressor Manual Pdf CFM @ 90 PSI, Tank Size & Compressor Calculator (2026)",
+    "description": "Calculate exact continuous SCFM, Boyle's Law tank drawdown time, and air compressor HP/Gallon sizing for Air Compressor Manual Pdf.",
+    "cfm": 11.5,
+    "tank_gal": 60,
+    "hp": 3.7,
+    "date": "2027-01-02"
   }
 ]
